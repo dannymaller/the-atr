@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Athletic Training Room - Editorial</title>
+<title>The Athletic Training Room — Editorial</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -218,7 +218,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
 .hero-title h1 .row { display: block; }
 .hero-title h1 .accent { color: var(--green-deep); font-weight: 600; }
 
-/* Hero body - lede + actions */
+/* Hero body — lede + actions */
 .hero-body {
   display: flex;
   flex-direction: column;
@@ -449,7 +449,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
 .serve-card .go .arrow { transition: transform 0.3s; }
 .serve-card:hover .go .arrow { transform: translateX(6px); }
 
-/* ========= SERVICES - From iteration 4 ========= */
+/* ========= SERVICES — From iteration 4 ========= */
 .services {
   padding: 130px 32px;
   background: var(--ink);
@@ -599,7 +599,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
   margin-bottom: 4px;
 }
 
-/* ========= TEAM - iteration 4 editorial style ========= */
+/* ========= TEAM — iteration 4 editorial style ========= */
 .team { padding: 130px 32px; background: var(--paper); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
 .team-intro {
   display: grid;
@@ -634,10 +634,16 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
 }
 .team-card:hover { background: var(--paper-2); }
 .team-photo {
-  background-size: cover;
-  background-position: center top;
   background-color: var(--paper-3);
-  min-height: 380px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+}
+.team-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
   filter: grayscale(15%);
 }
 .team-info {
@@ -775,7 +781,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
   grid-template-columns: repeat(5, 1fr);
   margin-top: 60px;
   border: 2px solid var(--ink);
-  background: var(--paper-2);
+  background: var(--paper);
 }
 .partner-cell {
   border-right: 1px solid var(--rule);
@@ -788,9 +794,19 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
   background: var(--paper);
   transition: background 0.3s;
 }
-.partner-cell:nth-child(5n) { border-right: none; }
-.partner-cell:nth-last-child(-n+5) { border-bottom: none; }
 .partner-cell:hover { background: var(--paper-2); }
+.partner-cell .partner-text {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+  color: rgba(20,20,15,0.55);
+  transition: color 0.3s;
+}
+.partner-cell:hover .partner-text { color: var(--ink); }
 .partner-cell img {
   max-height: 70%;
   max-width: 80%;
@@ -871,7 +887,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
 .cta .btn.ghost { background: transparent; color: var(--paper); border-color: rgba(245, 241, 232, 0.5); }
 .cta .btn.ghost:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 
-/* Location picker - myofit-style */
+/* Location picker — myofit-style */
 .loc-picker {
   margin-top: 8px;
   max-width: 720px;
@@ -1136,13 +1152,10 @@ footer {
   .team-grid { grid-template-columns: 1fr; }
   .team-intro { grid-template-columns: 1fr; gap: 24px; }
   .team-card { grid-template-columns: 240px 1fr; }
-  .team-photo { min-height: 320px; }
+  .team-photo { min-height: 0; }
   .loc-grid { grid-template-columns: 1fr; }
   .partners-grid { grid-template-columns: repeat(3, 1fr); }
   .partner-cell:nth-child(5n) { border-right: 1px solid var(--rule); }
-  .partner-cell:nth-child(3n) { border-right: none; }
-  .partner-cell:nth-last-child(-n+5) { border-bottom: 1px solid var(--rule); }
-  .partner-cell:nth-last-child(-n+1) { border-bottom: none; }
   .foot-grid { grid-template-columns: 1fr 1fr; }
 }
 
@@ -1218,7 +1231,7 @@ footer {
   .team-intro { gap: 24px; margin-bottom: 40px; }
   .team-intro p { font-size: 16px; }
   .team-card { grid-template-columns: 1fr; }
-  .team-photo { min-height: 280px; }
+  .team-photo { min-height: 0; }
   .team-info { padding: 24px 20px; }
   .team-info h3 { font-size: 28px; }
   .team-info p { font-size: 14px; }
@@ -1230,8 +1243,6 @@ footer {
   .partners { padding: 80px 18px; }
   .partners-grid { grid-template-columns: repeat(2, 1fr); margin-top: 40px; }
   .partner-cell:nth-child(3n) { border-right: 1px solid var(--rule); }
-  .partner-cell:nth-child(2n) { border-right: none; }
-  .partner-cell:nth-last-child(-n+2) { border-bottom: none; }
   .partner-cell { padding: 14px; }
   .cta-inner { padding: 80px 18px; }
   .cta h2 { font-size: clamp(46px, 14vw, 80px); }
@@ -1289,10 +1300,10 @@ footer {
     <div class="status-left">
       <span class="dot"></span>
       <span>Now Booking</span>
-      <span class="status-locs">Des Moines · Waukee · Indianola Coming Soon</span>
+      <span class="status-locs">Ankeny · Waukee · Indianola Coming Soon</span>
     </div>
     <div class="status-right">
-      <a href="tel:5159645000">(515) 964-5000</a>
+      <a href="tel:5159753913">(515) 975-3913</a>
       <a href="mailto:ATRankeny@gmail.com">ATRankeny@gmail.com</a>
     </div>
   </div>
@@ -1314,7 +1325,7 @@ footer {
 
   <div class="hero-stats">
     <div class="stat">
-      <div class="big">07</div>
+      <div class="big">08</div>
       <div class="lbl">Certified Trainers</div>
     </div>
     <div class="stat">
@@ -1409,7 +1420,6 @@ footer {
       <div class="desc">Full health history, evaluation of acute and chronic musculoskeletal injuries, and a body movement screening. We build the plan around your sport and your goals.</div>
       <div class="book">
         <div class="book-label">Schedule</div>
-        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Des Moines <span class="arrow">→</span></a>
         <a href="https://outlook.office.com/book/TheATRWaukee@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Waukee <span class="arrow">→</span></a>
       </div>
     </div>
@@ -1419,7 +1429,6 @@ footer {
       <div class="desc">Decrease pain, restore mobility, rebuild strength. Certified athletic trainers walk you back to your sport on a timeline that protects the return.</div>
       <div class="book">
         <div class="book-label">Schedule</div>
-        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Des Moines <span class="arrow">→</span></a>
         <a href="https://outlook.office.com/book/TheATRWaukee@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Waukee <span class="arrow">→</span></a>
       </div>
     </div>
@@ -1429,7 +1438,7 @@ footer {
       <div class="desc">Monofilament needles release muscle tension and trigger points, creating the local, segmental, and systemic conditions for healing.</div>
       <div class="book">
         <div class="book-label">Schedule</div>
-        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Des Moines <span class="arrow">→</span></a>
+        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Ankeny <span class="arrow">→</span></a>
         <a href="https://outlook.office.com/book/TheATRWaukee@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Waukee <span class="arrow">→</span></a>
       </div>
     </div>
@@ -1439,7 +1448,7 @@ footer {
       <div class="desc">Cupping, soft-tissue mobilization, myofascial release, targeted stretching. Sessions tailored to what your body needs that day.</div>
       <div class="book">
         <div class="book-label">Schedule</div>
-        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Des Moines <span class="arrow">→</span></a>
+        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Ankeny <span class="arrow">→</span></a>
         <a href="https://outlook.office.com/book/TheATRWaukee@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Waukee <span class="arrow">→</span></a>
       </div>
     </div>
@@ -1449,7 +1458,6 @@ footer {
       <div class="desc">Personalized movement assessments identify imbalances and risk factors before they become injuries. For individuals or whole teams.</div>
       <div class="book">
         <div class="book-label">Schedule</div>
-        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Des Moines <span class="arrow">→</span></a>
         <a href="https://outlook.office.com/book/TheATRWaukee@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Waukee <span class="arrow">→</span></a>
       </div>
     </div>
@@ -1459,7 +1467,7 @@ footer {
       <div class="desc">Compression therapy moves fluid out of heavy legs and circulates blood, oxygen, and nutrients to the muscles that need them.</div>
       <div class="book">
         <div class="book-label">Schedule</div>
-        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Des Moines <span class="arrow">→</span></a>
+        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Ankeny <span class="arrow">→</span></a>
       </div>
     </div>
     <div class="service-row">
@@ -1468,7 +1476,6 @@ footer {
       <div class="desc">Virtual return-to-play guidance for athletes and parents. We track the protocol so you know what's next at every stage.</div>
       <div class="book">
         <div class="book-label">Schedule</div>
-        <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Des Moines <span class="arrow">→</span></a>
         <a href="https://outlook.office.com/book/TheATRWaukee@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="book-btn-svc">Waukee <span class="arrow">→</span></a>
       </div>
     </div>
@@ -1500,7 +1507,7 @@ footer {
     <div class="section-num">The Founder</div>
     <h2>Built by someone <span class="accent">who's been there.</span></h2>
     <p>Michael Donahue opened the first Athletic Training Room in 2015 with one goal: bring hands-on sports medicine to athletes who deserve better than a referral chain. No insurance gatekeeping. No protocol shortcuts.</p>
-    <p>A decade in, the team has grown to seven certified athletic trainers across three Iowa locations. The mission has not changed.</p>
+    <p>A decade in, the team has grown to eight certified athletic trainers across three Iowa locations. The mission has not changed.</p>
     <div class="sig">
       <span class="name">Michael Donahue, ATC, DAT</span>
       Founder · Owner
@@ -1514,13 +1521,13 @@ footer {
   <h2 class="section-title">Meet the <span class="accent">athletic trainers.</span></h2>
   <div class="team-intro">
     <div></div>
-    <p>Seven certified athletic trainers serving athletes across central Iowa. Combined decades of experience at the collegiate, professional, and prep levels, plus advanced credentials in dry needling, concussion management, and sport rehabilitation.</p>
+    <p>Eight certified athletic trainers serving athletes across central Iowa. Combined decades of experience at the collegiate, professional, and prep levels, plus advanced credentials in dry needling, concussion management, and sport rehabilitation.</p>
   </div>
 
   <div class="team-grid">
 
     <div class="team-card">
-      <div class="team-photo" style="background-image: url('assets/headshot-michael.jpg');"></div>
+      <div class="team-photo"><img src="assets/headshot-michael.jpg" alt="Michael Donahue"></div>
       <div class="team-info">
         <div>
           <div class="role">Owner · Athletic Trainer</div>
@@ -1532,19 +1539,19 @@ footer {
     </div>
 
     <div class="team-card">
-      <div class="team-photo" style="background-image: url('assets/headshot-kelly.jpg');"></div>
+      <div class="team-photo"><img src="assets/headshot-kelly.jpg" alt="Kelly Caldwell"></div>
       <div class="team-info">
         <div>
           <div class="role">Athletic Trainer</div>
           <h3>Kelly Caldwell</h3>
-          <p>Born and raised in Normal, Illinois, Kelly earned her Master's in Athletic Training from Iowa State University, specializing in women's soccer during her graduate work. She joined The ATR in May 2025 and currently provides athletic training for the Des Moines Menace and Saydel High School, working primarily out of the Des Moines location.</p>
+          <p>Born and raised in Normal, Illinois, Kelly earned her Master's in Athletic Training from Iowa State University, specializing in women's soccer during her graduate work. She joined The ATR in May 2025 and currently provides athletic training for the Des Moines Menace and Saydel High School, working primarily out of the Ankeny location.</p>
         </div>
         <div class="credentials">ATC · MS / Joined 2025</div>
       </div>
     </div>
 
     <div class="team-card">
-      <div class="team-photo" style="background-image: url('assets/headshot-blank.jpg');"></div>
+      <div class="team-photo"><img src="assets/headshot-blank.jpg" alt="The ATR athletic trainer"></div>
       <div class="team-info">
         <div>
           <div class="role">Athletic Trainer</div>
@@ -1556,7 +1563,19 @@ footer {
     </div>
 
     <div class="team-card">
-      <div class="team-photo" style="background-image: url('assets/headshot-nealey.jpg');"></div>
+      <div class="team-photo"><img src="assets/headshot-madi.jpg" alt="Madi Adams"></div>
+      <div class="team-info">
+        <div>
+          <div class="role">Athletic Trainer</div>
+          <h3>Madi Adams</h3>
+          <p>Madi is an athletic trainer with The ATR, providing athletic training services to Martensdale St. Mary's and at events throughout the Des Moines area. She joined The ATR in June 2026 after earning her B.S. in Kinesiology and her Master of Athletic Training from Drake University in May 2026. Madi has also coached CrossFit since 2018, which gives her firsthand experience with training, movement, and injury prevention.</p>
+        </div>
+        <div class="credentials">ATC · MAT / Joined 2026</div>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <div class="team-photo"><img src="assets/headshot-nealey.jpg" alt="Nealey Webster"></div>
       <div class="team-info">
         <div>
           <div class="role">Athletic Trainer · Indianola Lead</div>
@@ -1568,7 +1587,7 @@ footer {
     </div>
 
     <div class="team-card">
-      <div class="team-photo" style="background-image: url('assets/headshot-blank.jpg');"></div>
+      <div class="team-photo"><img src="assets/headshot-blank.jpg" alt="The ATR athletic trainer"></div>
       <div class="team-info">
         <div>
           <div class="role">Athletic Trainer</div>
@@ -1580,7 +1599,7 @@ footer {
     </div>
 
     <div class="team-card">
-      <div class="team-photo" style="background-image: url('assets/headshot-blank.jpg');"></div>
+      <div class="team-photo"><img src="assets/headshot-blank.jpg" alt="The ATR athletic trainer"></div>
       <div class="team-info">
         <div>
           <div class="role">Athletic Trainer</div>
@@ -1592,7 +1611,7 @@ footer {
     </div>
 
     <div class="team-card">
-      <div class="team-photo" style="background-image: url('assets/headshot-lauren.jpg');"></div>
+      <div class="team-photo"><img src="assets/headshot-lauren.jpg" alt="Lauren Runquist"></div>
       <div class="team-info">
         <div>
           <div class="role">Athletic Trainer · Dry Needling Certified</div>
@@ -1625,11 +1644,11 @@ footer {
   <div class="loc-grid">
     <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="loc-card">
       <div class="status">Now Booking</div>
-      <h3>Des Moines</h3>
+      <h3>Ankeny</h3>
       <address>
-        2900 100th Street, Ste 308<br>
-        Urbandale, IA 50322<br>
-        (515) 964-5000
+        Street address to come<br>
+        Ankeny, IA<br>
+        (515) 975-3913
       </address>
       <div class="book-link"><span>Schedule a Visit</span><span class="val">→</span></div>
     </a>
@@ -1637,9 +1656,9 @@ footer {
       <div class="status">Now Booking</div>
       <h3>Waukee</h3>
       <address>
-        Suburban Wellness Center<br>
+        805 SE Waco Pl<br>
         Waukee, IA 50263<br>
-        (515) 964-5000
+        (515) 975-3913
       </address>
       <div class="book-link"><span>Schedule a Visit</span><span class="val">→</span></div>
     </a>
@@ -1649,7 +1668,7 @@ footer {
       <address>
         New location opening 2026<br>
         Indianola, IA<br>
-        (515) 964-5000
+        (515) 975-3913
       </address>
       <div class="book-link"><span>Stay Updated</span><span class="val">→</span></div>
     </a>
@@ -1662,16 +1681,17 @@ footer {
   <h2 class="section-title">Partners <span class="accent">across the state.</span></h2>
 
   <div class="partners-grid">
-    <div class="partner-cell"><img src="assets/partners-Iowa-Soccer.jpeg" alt="Iowa Soccer"></div>
+    <div class="partner-cell"><span class="partner-text">Des Moines Menace</span></div>
     <div class="partner-cell"><img src="assets/partners-Barnstormers.png" alt="Iowa Barnstormers"></div>
-    <div class="partner-cell"><img src="assets/partners-grand-view-christian.png" alt="Grand View Christian"></div>
-    <div class="partner-cell"><img src="assets/partners-AAU-Wrestling.png" alt="AAU Wrestling"></div>
+    <div class="partner-cell"><img src="assets/partners-Iowa-Soccer.jpeg" alt="Iowa Soccer Association"></div>
+    <div class="partner-cell"><img src="assets/partners-AAU-Wrestling.png" alt="Iowa AAU Wrestling"></div>
     <div class="partner-cell"><img src="assets/partners-Catch-DSM.png" alt="Catch Des Moines"></div>
-    <div class="partner-cell"><img src="assets/partners-fusionetics.png" alt="Fusionetics"></div>
-    <div class="partner-cell"><img src="assets/partners-TRoI.jpeg" alt="Triathlon Racers of Iowa"></div>
-    <div class="partner-cell"><img src="assets/partners-Iowa-Crush.png" alt="Iowa Crush"></div>
-    <div class="partner-cell"><img src="assets/partners-eagle.jpeg" alt="Ankeny Christian"></div>
-    <div class="partner-cell"><img src="assets/partners-krueger.jpeg" alt="Krueger Chiropractic"></div>
+    <div class="partner-cell"><span class="partner-text">Saydel High School</span></div>
+    <div class="partner-cell"><span class="partner-text">Martensdale St. Mary's High School</span></div>
+    <div class="partner-cell"><img src="assets/partners-grand-view-christian.png" alt="Grand View Christian High School"></div>
+    <div class="partner-cell"><span class="partner-text">Interstate Thirty-Five High School</span></div>
+    <div class="partner-cell"><span class="partner-text">Winterset High School</span></div>
+    <div class="partner-cell"><span class="partner-text">Faith Baptist Bible College</span></div>
   </div>
 </section>
 
@@ -1687,7 +1707,7 @@ footer {
       <div class="loc-picker-label">Select your location</div>
       <div class="loc-picker-grid">
         <a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="loc-pick">
-          <span class="loc-pick-name">Des Moines</span>
+          <span class="loc-pick-name">Ankeny</span>
           <span class="loc-pick-arrow">→</span>
         </a>
         <a href="https://outlook.office.com/book/TheATRWaukee@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="loc-pick">
@@ -1710,7 +1730,7 @@ footer {
     <div>
       <h5>Headquarters</h5>
       <p>2900 100th Street, Ste 308<br>Urbandale, IA 50322</p>
-      <p style="margin-top: 12px;"><a href="tel:5159645000">(515) 964-5000</a><br><a href="mailto:ATRankeny@gmail.com">ATRankeny@gmail.com</a></p>
+      <p style="margin-top: 12px;"><a href="tel:5159753913">(515) 975-3913</a><br><a href="mailto:ATRankeny@gmail.com">ATRankeny@gmail.com</a></p>
     </div>
     <div>
       <h5>Care</h5>
@@ -1721,7 +1741,7 @@ footer {
     </div>
     <div>
       <h5>Visit</h5>
-      <a href="#locations">Des Moines</a>
+      <a href="#locations">Ankeny</a>
       <a href="#locations">Waukee</a>
       <a href="#locations">Indianola</a>
     </div>
@@ -1735,7 +1755,7 @@ footer {
   <div class="foot-bottom">
     <span>© 2026 The Athletic Training Room · Est. 2015</span>
     <span class="designer">Designed by <a href="https://dannymaller.com" target="_blank" rel="noopener">Danny Maller</a></span>
-    <span>Ankeny · Des Moines · Waukee · Indianola</span>
+    <span>Ankeny · Waukee · Indianola</span>
   </div>
 </footer>
 
