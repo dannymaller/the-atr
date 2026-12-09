@@ -763,12 +763,9 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   margin-top: 60px;
-  border: 2px solid var(--ink);
   background: var(--paper);
 }
 .partner-cell {
-  border-right: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
   aspect-ratio: 1.6;
   display: flex;
   align-items: center;
@@ -777,7 +774,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
   background: var(--paper);
   transition: background 0.3s;
 }
-.partner-cell:hover { background: var(--paper-2); }
+.partner-cell:hover { background: #ffffff; }
 .partner-cell .partner-text {
   font-family: 'Oswald', sans-serif;
   font-weight: 500;
@@ -1136,7 +1133,6 @@ footer {
   .team-photo { min-height: 320px; }
   .loc-grid { grid-template-columns: 1fr; }
   .partners-grid { grid-template-columns: repeat(3, 1fr); }
-  .partner-cell:nth-child(5n) { border-right: 1px solid var(--rule); }
   .foot-grid { grid-template-columns: 1fr 1fr; }
 }
 
@@ -1199,7 +1195,6 @@ footer {
   .loc-card h3 { font-size: 42px; }
   .partners { padding: 80px 18px; }
   .partners-grid { grid-template-columns: repeat(2, 1fr); margin-top: 40px; }
-  .partner-cell:nth-child(3n) { border-right: 1px solid var(--rule); }
   .partner-cell { padding: 14px; }
   .cta-inner { padding: 80px 18px; }
   .cta h2 { font-size: clamp(46px, 14vw, 80px); }
@@ -1860,7 +1855,7 @@ footer {
 <section class="cta" id="book">
   <div class="cta-photo"></div>
   <div class="cta-inner">
-    <h2>Book in Under <span class="accent">60 Seconds.</span></h2>
+    <h2>Book in Under<br><span class="accent">60 Seconds.</span></h2>
     <p class="cta-sub">Most online bookings get a same-week slot.</p>
 
     <div class="loc-picker">
