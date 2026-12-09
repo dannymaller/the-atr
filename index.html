@@ -199,6 +199,8 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
   50% { transform: scale(1.5); opacity: 0; }
 }
 .hero-status .status-locs { color: var(--ink-soft); }
+.hero-status .status-locs a { color: inherit; text-decoration: underline; text-underline-offset: 2px; transition: color 0.2s; }
+.hero-status .status-locs a:hover { color: var(--ink); }
 .hero-status .status-right { display: flex; gap: 24px; }
 .hero-status .status-right a { color: var(--ink); transition: color 0.2s; }
 .hero-status .status-right a:hover { color: var(--green-deep); }
@@ -685,7 +687,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
   border-top: 1px solid var(--rule);
   padding-top: 14px;
 }
-.team-card.hire { background: var(--paper-2); }
+.team-card.hire { background: var(--paper-2); grid-column: 1 / -1; }
 .team-card.hire:hover { background: var(--ink); }
 .team-card.hire .team-info { grid-column: 1 / -1; padding: 56px 40px; }
 .team-card.hire .team-info h3 { font-size: 46px; line-height: 0.95; margin-bottom: 18px; }
@@ -905,7 +907,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
 }
 .loc-picker-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
 .loc-pick {
@@ -1300,7 +1302,7 @@ footer {
     <div class="status-left">
       <span class="dot"></span>
       <span>Now Booking</span>
-      <span class="status-locs">Ankeny · Waukee · Indianola Coming Soon</span>
+      <span class="status-locs"><a href="https://outlook.office.com/book/TheATRDesMoines2@theathletictrainer.com/?ismsaljsauthenabled" target="_blank">Ankeny</a> · <a href="https://outlook.office.com/book/TheATRWaukee@theathletictrainer.com/?ismsaljsauthenabled" target="_blank">Waukee</a> · <a href="https://bookings.cloud.microsoft/book/TheATRIndianola@theathletictrainer.com/?ismsaljsauthenabled" target="_blank">Indianola</a></span>
     </div>
     <div class="status-right">
       <a href="tel:5159753913">(515) 975-3913</a>
@@ -1551,7 +1553,7 @@ footer {
     </div>
 
     <div class="team-card">
-      <div class="team-photo"><img src="assets/headshot-blank.jpg" alt="The ATR athletic trainer"></div>
+      <div class="team-photo"><img src="assets/headshot-courtney.jpg" alt="Courtney Joint"></div>
       <div class="team-info">
         <div>
           <div class="role">Athletic Trainer</div>
@@ -1646,8 +1648,8 @@ footer {
       <div class="status">Now Booking</div>
       <h3>Ankeny</h3>
       <address>
-        Street address to come<br>
-        Ankeny, IA<br>
+        2701 SE Convenience Blvd, Suite 11<br>
+        Ankeny, IA 50021<br>
         (515) 975-3913
       </address>
       <div class="book-link"><span>Schedule a Visit</span><span class="val">→</span></div>
@@ -1662,15 +1664,15 @@ footer {
       </address>
       <div class="book-link"><span>Schedule a Visit</span><span class="val">→</span></div>
     </a>
-    <a href="mailto:ATRankeny@gmail.com?subject=Indianola%20Updates" class="loc-card coming">
-      <div class="status">Coming Soon</div>
+    <a href="https://bookings.cloud.microsoft/book/TheATRIndianola@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="loc-card">
+      <div class="status">Now Booking</div>
       <h3>Indianola</h3>
       <address>
-        New location opening 2026<br>
-        Indianola, IA<br>
+        502 S Jefferson Way<br>
+        Indianola, IA 50125<br>
         (515) 975-3913
       </address>
-      <div class="book-link"><span>Stay Updated</span><span class="val">→</span></div>
+      <div class="book-link"><span>Schedule a Visit</span><span class="val">→</span></div>
     </a>
   </div>
 </section>
@@ -1699,8 +1701,7 @@ footer {
 <section class="cta" id="book">
   <div class="cta-photo"></div>
   <div class="cta-inner">
-    <div class="cta-eyebrow">Book In Under 60 Seconds</div>
-    <h2>Stop guessing.<br>Start <span class="accent">healing.</span></h2>
+    <h2>Book in Under <span class="accent">60 Seconds.</span></h2>
     <p class="cta-sub">Walk-ins welcome at every location. Most online bookings get a same-week slot.</p>
 
     <div class="loc-picker">
@@ -1712,6 +1713,10 @@ footer {
         </a>
         <a href="https://outlook.office.com/book/TheATRWaukee@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="loc-pick">
           <span class="loc-pick-name">Waukee</span>
+          <span class="loc-pick-arrow">→</span>
+        </a>
+        <a href="https://bookings.cloud.microsoft/book/TheATRIndianola@theathletictrainer.com/?ismsaljsauthenabled" target="_blank" class="loc-pick">
+          <span class="loc-pick-name">Indianola</span>
           <span class="loc-pick-arrow">→</span>
         </a>
       </div>
