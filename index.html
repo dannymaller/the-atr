@@ -205,8 +205,18 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
 .hero-status .status-right a { color: var(--ink); transition: color 0.2s; }
 .hero-status .status-right a:hover { color: var(--green-deep); }
 
+.hero-logo {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.hero-logo img {
+  height: clamp(70px, 9vw, 120px);
+  width: auto;
+  display: inline-block;
+}
 .hero-title {
   margin-bottom: 60px;
+  text-align: center;
 }
 .hero-title h1 {
   font-family: 'Oswald', sans-serif;
@@ -224,9 +234,13 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
 .hero-body {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 32px;
   margin-top: 60px;
   max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
 }
 .hero-body .lede {
   font-size: 21px;
@@ -247,6 +261,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
+  justify-content: center;
 }
 .btn {
   display: inline-flex;
@@ -281,6 +296,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
 .hero-stats .stat {
   padding: 28px 24px;
   border-right: 1px solid var(--rule);
+  text-align: center;
 }
 .hero-stats .stat:last-child { border-right: none; }
 .hero-stats .stat .big {
@@ -686,7 +702,7 @@ nav.main .nav-center .nav-dropdown-menu a:hover {
   border-top: 1px solid var(--rule);
   padding-top: 14px;
 }
-.team-card.hire { background: var(--paper-2); grid-column: 1 / -1; }
+.team-card.hire { background: var(--paper-2); grid-column: 1 / -1; text-decoration: none; color: inherit; cursor: pointer; }
 .team-card.hire:hover { background: var(--ink); }
 .team-card.hire .team-info { grid-column: 1 / -1; padding: 56px 40px; }
 .team-card.hire .team-info h3 { font-size: 46px; line-height: 0.95; margin-bottom: 18px; }
@@ -1304,6 +1320,10 @@ footer {
     </div>
   </div>
 
+  <div class="hero-logo">
+    <img src="assets/atr-logo.png" alt="The Athletic Training Room">
+  </div>
+
   <div class="hero-title">
     <h1>
       <span class="row">Elite level care</span>
@@ -1617,16 +1637,16 @@ footer {
       </div>
     </div>
 
-    <div class="team-card hire">
+    <a href="mailto:ATRankeny@gmail.com" class="team-card hire">
       <div class="team-info">
         <div>
           <div class="role">Join the Team</div>
           <h3>Now hiring<br>athletic trainers.</h3>
           <p>Build your practice with a team that values continuing education, mentorship, and a real community of certified pros. We work with high schools, colleges, pro teams, and statewide events across Iowa.</p>
         </div>
-        <a href="mailto:ATRankeny@gmail.com" class="apply-link">Email Us →</a>
+        <span class="apply-link">Email Us →</span>
       </div>
-    </div>
+    </a>
 
   </div>
 </section>
