@@ -1889,5 +1889,13 @@ footer {
   <a href="#book">Book Now</a>
 </div>
 
+<script>
+document.querySelectorAll('.mobile-menu a').forEach(function(a){
+  a.addEventListener('click', function(){
+    document.querySelector('.mobile-menu').classList.remove('open');
+    document.querySelector('.nav-toggle').classList.remove('open');
+  });
+});
+</script>
 </body>
 </html>
